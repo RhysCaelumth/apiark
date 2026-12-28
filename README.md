@@ -325,3 +325,10 @@ Contributions are welcome! Check out the [GitHub Issues](https://github.com/berb
 <p align="center">
   <sub>If ApiArk helps your workflow, consider giving it a star. It helps others discover the project.</sub>
 </p>
+
+
+## Contributors
+Huge thanks to everyone who contributed code, docs or ideas!
+[![Contributors](https://contrib.rocks/image?repo=RhysCaelumth/apiark)](https://github.com/RhysCaelumth/apiark/graphs/contributors)
+## License
+[![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
